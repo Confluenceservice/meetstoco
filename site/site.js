@@ -6,7 +6,7 @@
      a Google Sheet, through the Apps Script web app (see SETUP.md)
    - { type: 'post', url: '/api/...' }  any endpoint that accepts JSON
    - no url yet: the form offers a ready-written email instead.                       */
-var SHEET_URL = ''; // paste the Apps Script web app URL here (ends in /exec)
+var SHEET_URL = 'https://script.google.com/macros/s/AKfycbzuJbcBu52SAi9atDpoISjZREilSdGReTAJDpFuQE2qN8INMkZMKLK5yLU5fl36R84s3g/exec'; // paste the Apps Script web app URL here (ends in /exec)
 var STOCO_FORMS = {
   waitlist: { type: 'sheet', url: SHEET_URL, fallbackEmail: 'hello@meetstoco.com' },
   pilot:    { type: 'sheet', url: SHEET_URL, fallbackEmail: 'care@meetstoco.com' }
